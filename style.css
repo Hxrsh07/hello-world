@@ -1,0 +1,35 @@
+
+body {
+    background-color: rgba(53, 25, 4, 0.921);
+}
+
+.head {
+    color: darkblue;
+}
+
+#bglime {
+    background-color: lime;
+}
+
+h2#bglime {
+    color: red;
+}
+
+p {
+    color: white;
+}
+
+#para {
+    color: green;
+}
+
+p#para {
+    color: black;
+    font-size: 24px;
+}
+
+strong {
+    color: red;
+    font-weight: bold;
+    text-decoration: underline;
+}
