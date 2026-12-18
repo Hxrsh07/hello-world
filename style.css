@@ -1,35 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
 
 body {
+    width: 100vw;
+    height: 100vh;
     background-color: rgba(53, 25, 4, 0.921);
 }
 
-.head {
-    color: darkblue;
+.container {
+    width: 50vw;
+    height: 60vh;
+    margin: 20vh auto;
+    border: 1px solid #cccccc;
 }
 
-#bglime {
-    background-color: lime;
+.container img {
+    width: 100%;
+    height: 80%;
+    display: block;
+    object-fit: cover;
 }
 
-h2#bglime {
-    color: red;
-}
-
-p {
+.container button {
+    width: 100%;
+    height: 20%;
+    border: none;
+    background: linear-gradient(to right, #ffc107, #43d854);
     color: white;
-}
-
-#para {
-    color: green;
-}
-
-p#para {
-    color: black;
-    font-size: 24px;
-}
-
-strong {
-    color: red;
-    font-weight: bold;
-    text-decoration: underline;
+    font-size: 1.5vw;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
 }
