@@ -4,64 +4,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laundry Mart - Login</title>
+    <title>TUTEDUDE</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="main-container">
+    <!-- Navbar -->
+    <header class="navbar">
 
-        <div class="image-section">
-            <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Laundry Washing Machine">
-        </div>
+        <div class="logo">Logo</div>
 
-        <div class="login-section">
+        <nav class="nav-menu" id="navMenu">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </nav>
 
-            <div class="login-form">
+        <div class="nav-actions">
 
-                <h1>Hello Again!</h1>
-                <p class="subtitle">Welcome back! We missed you!</p>
+            <button class="username">Username</button>
 
-                <form>
-
-                    <div class="input-group">
-                        <label for="email">Email</label>
-                        <input
-                            type="email"
-                            id="email"
-                            placeholder="Enter your email"
-                            required
-                        >
-                    </div>
-
-                    <div class="input-group">
-                        <label for="password">Password</label>
-                        <input
-                            type="password"
-                            id="password"
-                            placeholder="Enter your password"
-                            required
-                        >
-                    </div>
-
-                    <a href="#" class="forgot-password">
-                        Forgot Password?
-                    </a>
-
-                    <button type="submit">Login</button>
-
-                    <p class="register-text">
-                        Not a member?
-                        <a href="#">Register Now</a>
-                    </p>
-
-                </form>
-
-            </div>
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="navMenu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
         </div>
 
-    </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+
+        <section class="content">
+
+            <h1>
+                Revitalize Your<br>
+                Clothes with Expert<br>
+                <span>Laundry Services!</span>
+            </h1>
+
+            <p>
+                From premium dry cleaning to swift wash and fold, we
+                deliver care and convenience. Schedule a pickup and
+                rediscover the freshness of your clothes today!
+            </p>
+
+            <button class="service-btn">
+                Book a service today!
+            </button>
+
+        </section>
+
+        <section class="image-section">
+
+            <img
+                src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?q=80&w=1171&auto=format&fit=crop"
+                alt="Laundry Washing Machine"
+            >
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script>
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+        const navLinks = navMenu.querySelectorAll("a");
+
+        // Open and close menu
+        menuToggle.addEventListener("click", () => {
+
+            menuToggle.classList.toggle("active");
+            navMenu.classList.toggle("active");
+
+            const isOpen = navMenu.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close menu" : "Open menu"
+            );
+
+        });
+
+        // Close menu after clicking navigation links
+        navLinks.forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                menuToggle.classList.remove("active");
+                navMenu.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open menu");
+
+            });
+
+        });
+
+    </script>
 
 </body>
 </html>
